@@ -1,8 +1,8 @@
 # TCDD Teknik Dijital Süreç Yönetim Sistemi
 
-TCDD Teknik'teki stajımda geliştirdiğim kurumsal web sistemi. Arıza, refakat ve imalat raporlarını tek merkezde toplar, resmi belgeyi formdan otomatik üretir.
+TCDD Teknik için geliştirdiğim kurumsal web sistemi. Arıza, refakat ve imalat raporlarını tek merkezde toplar; resmi belgeyi formdan otomatik üretir.
 
-**Rolüm:** Süreç analizi, sistem tasarımı ve yazılım geliştirme<br>**Durum:** Staj projesi, 2025
+**Rol:** Süreç analizi, sistem tasarımı ve full-stack geliştirme<br>**Durum:** Kurum yönetimine sunuldu ve olumlu değerlendirildi, 2025
 
 <p><picture>
   <source media="(max-width: 600px)" srcset="gorsel/tcdd-tel.png">
@@ -11,34 +11,30 @@ TCDD Teknik'teki stajımda geliştirdiğim kurumsal web sistemi. Arıza, refakat
 
 <sub>Görseller örnek verilerle hazırlanmıştır.</sub>
 
-## Problem
+## Teknik Zorluk
 
-Saha ekipleri raporları ofisteki bilgisayarlarda Excel ile hazırlıyor ve mesajlaşma uygulaması üzerinden paylaşıyordu. Kayıtlar dağınık kalıyor, geçmiş raporlara erişim ve kurumsal takip zorlaşıyordu.
+Saha ekipleri raporları Excel ile hazırlıyor ve mesajlaşma uygulamaları üzerinden paylaşıyordu. Kayıtlar dağınık kalıyor, geçmiş raporlara erişim ve kurumsal takip zorlaşıyordu.
 
-## Nasıl Çözdüm
+## Mimari ve Çözümler
 
-### Süreç analizi
+### Süreç Analizi
 
-Sahadaki mühendis ve teknik personelle görüşerek raporlama akışını ve darboğazlarını belirledim. Veri modelini arıza, refakat ve imalat süreçlerine göre kurdum.
+Sahadaki mühendis ve teknik personelle görüşerek raporlama akışını ve darboğazları belirledim. Veri modelini arıza, refakat ve imalat süreçlerine göre kurguladım.
 
-### Belge otomasyonu
+### Belge Otomasyonu
 
 Form verisi ve saha fotoğrafları kurumun resmi Word şablonuna otomatik işlenir. Fotoğraflar çalışma öncesi ve sonrası olarak ayrılır, yönü ve boyutu belgeye göre düzenlenir.
 
-### Kayıt bütünlüğü
+### Kayıt Bütünlüğü
 
-Her rapor türü kendi numara dizisini kullanır. Form numarası sunucuda, tek veritabanı işlemi içinde atanır.
+Her rapor türü kendi numara dizisini kullanır. Form numarası sunucuda, tek veritabanı işlemi içinde atanır; çakışan numara oluşmaz.
 
-### Erişim ve arşiv
+### Rol Bazlı Erişim ve Arşiv
 
-Erişim role göre ayrılır: personel kendi raporlarını, yönetici bütün arşivi görür. Yönetim ekranı, kayıtları tarih, sistem, firma ve personele göre sorgular.
+Personel yalnızca kendi raporlarını, yönetici bütün arşivi görür. Yönetim ekranı kayıtları tarih, sistem, firma ve personele göre sorgular.
 
-## Sonuç
-
-Sistemi kurum yönetimine sundum ve olumlu değerlendirildi. Kurumsal onay süreci tamamlanmadığı için canlı kullanıma alınmadı.
-
-## Teknolojiler
+## Teknoloji Yığını
 
 `Python` `Django` `SQLite` `docxtpl` `Pillow`
 
-<sub>Bu depo tanıtım amaçlıdır, kaynak kodu gizlidir.</sub>
+<sub>Bu depo projenin tanıtım sayfasıdır; kaynak kodu gizlidir.</sub>
